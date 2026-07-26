@@ -1,0 +1,2 @@
+# Automated-Employee-Onboarding-Off-boarding-System
+Automated Employee Onboarding &amp; Offboarding System is a responsive web-based HR management application that streamlines the employee onboarding and offboarding process. It automates request management, task allocation, SLA tracking, and activity monitoring through an intuitive dashboard, reducing manual effort and improving operational efficiency.
